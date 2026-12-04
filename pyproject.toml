@@ -1,0 +1,14 @@
+[project]
+name = "ragbase"
+version = "1.0.0"
+description = "Dependency-free BM25 retrieval baseline and evaluation harness for RAG experiments. Synthetic sample data."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
